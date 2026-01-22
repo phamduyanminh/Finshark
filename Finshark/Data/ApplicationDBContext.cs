@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Finshark.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace Finshark.Data
 {
